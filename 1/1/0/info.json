@@ -1,0 +1,11 @@
+{
+  "zone": 0,
+  "provider": "hijake.xyz",
+  "children" [
+    {
+      "zone": 0,
+      "provider": "jake.com",
+      "description": "1.1.0.0"
+    }
+  ]
+}
