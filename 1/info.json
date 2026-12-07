@@ -1,0 +1,16 @@
+{
+  "zone": "1",
+  "provider": "ndnc.org",
+  "children": [
+    {
+      "zone": 0,
+      "provider": "zone.dns",
+      "description": "Used for DNS Servers"
+    },
+    {
+      "zone": 1,
+      "provider": "a.com",
+      "description": "IPs for business use"
+    }
+  ]
+}
