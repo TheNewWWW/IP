@@ -1,0 +1,16 @@
+{
+  "zone": 1,
+  "provider": "a.com",
+  "children": [
+    {
+      "zone": 0,
+      "provider": "hijake.xyz",
+      "description": "IPs used for HiJake Enterprises"
+    },
+    {
+      "zone": 1,
+      "provider": "hijake.xyz",
+      "description": "IPs used for HiJake Enterprises"
+    }
+  ]
+}
